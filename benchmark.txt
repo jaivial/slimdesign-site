@@ -1,0 +1,18 @@
+GRSCup memory benchmark: Fedora, 2026-12-16
+
+Source: slimdesign/bench/figma/RAM.md at 3dc5c6e (phase 9).
+PSS: proportional set size, in MiB. The Figma baseline is measured with
+one warm document open in slimium (Chromium).
+
+Document: 125 pages, 293,330 nodes and 2,597 images.
+
+Figma with GRSCup open                 1,264.5 MiB
+slimdesign MCP, peak editing              73.9 MiB  (17.1x less than Figma)
+slimdesign MCP, idle after open           21.9 MiB  (57.7x less than Figma)
+
+The editing run used 100 edits and 10 screenshots across three pages.
+PSS was sampled every 2 ms. The two slimdesign numbers refer to distinct
+workloads: the comparison is not a claim about all files or workloads.
+
+For context, slimdesign MCP peaked at 106.9 MiB while walking and taking a
+screenshot of all 125 pages, and at 108.5 MiB during 100 edits across 100 pages.

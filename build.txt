@@ -1,0 +1,18 @@
+Build slimdesign from a local source checkout
+
+These commands assume you already have the slimdesign source. The landing
+page does not contain or distribute the slimdesign application.
+
+Requirements: a C++20 compiler, CMake, Ninja, cairo (1.16 or later), FreeType,
+HarfBuzz, fontconfig, libpng and zlib development packages.
+
+    cd ~/slimdesign
+    cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+    cgrun -- cmake --build build
+    ./build/slimdesign mcp
+
+Configure your MCP client to launch the absolute path to the built binary
+with `mcp` as its sole argument. The protocol is JSON-RPC over stdio.
+For CLI commands, run `./build/slimdesign --help`.
+
+Source: slimdesign README.md (Build and test; MCP server).
