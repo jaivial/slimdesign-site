@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion demo · 342</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+  @font-face { font-family: Inter; src: url('../../fonts/inter.woff') format('woff'); font-weight: 400; }
+  @font-face { font-family: Inter; src: url('../../fonts/inter-semibold.woff') format('woff'); font-weight: 600; }
+  @font-face { font-family: 'Liberation Serif'; src: url('../../fonts/liberation-serif.woff') format('woff'); }
+  @font-face { font-family: 'Roboto Mono'; src: url('../../fonts/roboto-mono.woff') format('woff'); font-weight: 100 700; }
+  html, body { margin: 0; overflow: hidden; background: transparent; }
+  </style>
+</head>
+<body>
+  <main class="motion-demo342" data-sd="1:25">
+    <p class="motion-demo342__file" data-sd="1:26">motion-demo.sdj</p>
+    <p class="motion-demo342__duration" data-sd="1:27">2.6 s</p>
+    <div class="motion-demo342__header-rule" data-sd="1:28"></div>
+    <h2 class="motion-demo342__title" data-sd="1:29">Keyframes, springs and steps.</h2>
+    <div class="motion-demo342__row-1" data-sd="1:30">
+      <p class="motion-demo342__label" data-sd="1:31">Ease out</p>
+      <p class="motion-demo342__easing" data-sd="1:32">cubic-bezier</p>
+      <div class="motion-demo342__track" data-sd="1:33"></div>
+      <div class="motion-demo342__dot" data-sd="1:34"></div>
+    </div>
+    <div class="motion-demo342__row-2" data-sd="1:35">
+      <p class="motion-demo342__label-2" data-sd="1:36">Spring</p>
+      <p class="motion-demo342__easing-2" data-sd="1:37">spring(1,200,16)</p>
+      <div class="motion-demo342__track-2" data-sd="1:38"></div>
+      <div class="motion-demo342__dot-2" data-sd="1:39"></div>
+    </div>
+    <div class="motion-demo342__row-3" data-sd="1:40">
+      <p class="motion-demo342__label-3" data-sd="1:41">Steps</p>
+      <p class="motion-demo342__easing-3" data-sd="1:42">steps(6)</p>
+      <div class="motion-demo342__track-3" data-sd="1:43"></div>
+      <div class="motion-demo342__dot-3" data-sd="1:44"></div>
+    </div>
+    <div class="motion-demo342__bar" data-sd="1:45">
+      <div class="motion-demo342__progress" data-sd="1:46"></div>
+    </div>
+    <div class="motion-demo342__check" data-sd="1:47"></div>
+  </main>
+  <script src="animations.js"></script>
+</body>
+</html>
