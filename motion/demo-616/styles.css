@@ -31,20 +31,20 @@ img {
   max-width: none;
 }
 
-/* MotionDemo640 */
-.motion-demo640 {
+/* MotionDemo616 */
+.motion-demo616 {
   position: relative;
-  width: 640px;
+  width: 616px;
   height: 368px;
   background: linear-gradient(180deg, #f5f0e9 0%, #eee5d7 100%), #f5f0e9;
   border-radius: 8px;
 }
 
-.motion-demo640__file {
+.motion-demo616__file {
   position: absolute;
   left: 24px;
   top: 16px;
-  width: 472px;
+  width: 448px;
   height: 18px;
   font-family: "Roboto Mono", sans-serif;
   font-size: 12px;
@@ -55,9 +55,9 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__duration {
+.motion-demo616__duration {
   position: absolute;
-  left: 496px;
+  left: 472px;
   top: 16px;
   width: 120px;
   height: 18px;
@@ -71,20 +71,20 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__header-rule {
+.motion-demo616__header-rule {
   position: absolute;
   left: 24px;
   top: 44px;
-  width: 592px;
+  width: 568px;
   height: 1px;
   background-color: #d9ccba;
 }
 
-.motion-demo640__title {
+.motion-demo616__title {
   position: absolute;
   left: 24px;
   top: 62px;
-  width: 592px;
+  width: 568px;
   height: 40px;
   font-family: "Liberation Serif", sans-serif;
   font-size: 34px;
@@ -96,17 +96,17 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__row-1 {
+.motion-demo616__row-1 {
   position: absolute;
   left: 24px;
   top: 120px;
-  width: 592px;
+  width: 568px;
   height: 52px;
   background-color: #ebe2d4;
   border-radius: 6px;
 }
 
-.motion-demo640__label {
+.motion-demo616__label {
   position: absolute;
   left: 14px;
   top: 8px;
@@ -122,7 +122,7 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__easing {
+.motion-demo616__easing {
   position: absolute;
   left: 14px;
   top: 27px;
@@ -137,18 +137,18 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__track {
+.motion-demo616__track {
   position: absolute;
   left: 224px;
   top: 25px;
-  width: 352px;
+  width: 328px;
   height: 2px;
   background-color: #d9ccba;
 }
 
-.motion-demo640__dot {
+.motion-demo616__dot {
   position: absolute;
-  left: 560px;
+  left: 536px;
   top: 18px;
   width: 16px;
   height: 16px;
@@ -156,17 +156,17 @@ img {
   border-radius: 9999px;
 }
 
-.motion-demo640__row-2 {
+.motion-demo616__row-2 {
   position: absolute;
   left: 24px;
   top: 184px;
-  width: 592px;
+  width: 568px;
   height: 52px;
   background-color: #ebe2d4;
   border-radius: 6px;
 }
 
-.motion-demo640__label-2 {
+.motion-demo616__label-2 {
   position: absolute;
   left: 14px;
   top: 8px;
@@ -182,7 +182,7 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__easing-2 {
+.motion-demo616__easing-2 {
   position: absolute;
   left: 14px;
   top: 27px;
@@ -197,18 +197,18 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__track-2 {
+.motion-demo616__track-2 {
   position: absolute;
   left: 224px;
   top: 25px;
-  width: 352px;
+  width: 328px;
   height: 2px;
   background-color: #d9ccba;
 }
 
-.motion-demo640__dot-2 {
+.motion-demo616__dot-2 {
   position: absolute;
-  left: 560px;
+  left: 536px;
   top: 18px;
   width: 16px;
   height: 16px;
@@ -216,17 +216,17 @@ img {
   border-radius: 9999px;
 }
 
-.motion-demo640__row-3 {
+.motion-demo616__row-3 {
   position: absolute;
   left: 24px;
   top: 248px;
-  width: 592px;
+  width: 568px;
   height: 52px;
   background-color: #ebe2d4;
   border-radius: 6px;
 }
 
-.motion-demo640__label-3 {
+.motion-demo616__label-3 {
   position: absolute;
   left: 14px;
   top: 8px;
@@ -242,7 +242,7 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__easing-3 {
+.motion-demo616__easing-3 {
   position: absolute;
   left: 14px;
   top: 27px;
@@ -257,18 +257,18 @@ img {
   overflow-wrap: break-word;
 }
 
-.motion-demo640__track-3 {
+.motion-demo616__track-3 {
   position: absolute;
   left: 224px;
   top: 25px;
-  width: 352px;
+  width: 328px;
   height: 2px;
   background-color: #d9ccba;
 }
 
-.motion-demo640__dot-3 {
+.motion-demo616__dot-3 {
   position: absolute;
-  left: 560px;
+  left: 536px;
   top: 18px;
   width: 16px;
   height: 16px;
@@ -276,27 +276,27 @@ img {
   border-radius: 9999px;
 }
 
-.motion-demo640__bar {
+.motion-demo616__bar {
   position: absolute;
   left: 24px;
   top: 332px;
-  width: 556px;
+  width: 532px;
   height: 4px;
   background-color: #d9ccba;
 }
 
-.motion-demo640__progress {
+.motion-demo616__progress {
   position: absolute;
   left: 0;
   top: 0;
-  width: 556px;
+  width: 532px;
   height: 4px;
   background-color: #9c762f;
 }
 
-.motion-demo640__check {
+.motion-demo616__check {
   position: absolute;
-  left: 592px;
+  left: 568px;
   top: 322px;
   width: 24px;
   height: 24px;

@@ -38,3 +38,20 @@ cgrun -- python3 bench/measure.py --only figma-edits --rounds 7 --port 31763 \
 # Inspect the new results before replacing bench/results.json.
 make comparison-assets
 ```
+
+## Video and animation (slimdesign 0.12.0)
+
+`results.json` → `motion` keeps two sets apart. `release` copies the figures published with slimdesign 0.12.0 (README "Video and animation → RAM", CHANGELOG and the release QA): agent-path PSS before → after on GRSCup (idle 26.6 → 27.0, few-edits peak 76.3 → 77.1, all-pages walk 99.5 → 98.6, 100-page stress 107.6 → 107.9), an animation session on the release QA file (3.1 idle, 18.0 for 20 `get_screenshot atTime` at 2×, 29.8 for a 12-frame contact sheet, 16.9 for a 49-frame GIF, 70.8 before frames were streamed) and the web viewer (10.0 after load, 11.7 with 9 layers playing, 60 fps, p95 16.8 ms). The GRSCup agent-path numbers were not re-run for this page.
+
+`landing` was re-measured on 2026-12-17 with slimdesign 0.12.0 on this host, on the page's own demo file `design/motion-demo.sdj` (two cards, 616 and 342 px wide, one 2.6 s animation each); the release QA file is not in either repository, so the workloads are similar, not identical.
+
+- **Animation session** (`bench/motion/measure.py`, 5 runs, medians): one `slimdesign mcp` process on a disposable copy; PSS of the server and its children sampled every 10 ms from `smaps_rollup`. Idle after open 1.6 MiB; 20 `add_keyframes` 3.1; 20 `get_screenshot atTime` at 2× 12.1; a 12-frame `preview_animation` sheet 21.7; a 49-frame GIF (`export_animation` fps 20, 2400 ms) 12.6; 7.8 after. `add_video` of a 2 s H.264 clip peaks at 9.4 MiB for the server alone and 59.6 MiB including the ffmpeg child that extracts the poster.
+- **Web viewer** (`bench/motion/viewer.sh`, Slimium headless shell): `slimdesign web` on a copy of the demo, the page loaded, then the motion bar's API (`__sd.motion.api.choose` + `play`) runs the 9-layer animation; PSS of the `slimdesign web` process sampled every ~20 ms. 1440 × 900, 5 runs: 9.0 MiB after load and 10.1 MiB peak while playing (medians), 60 fps, p95 frame time 16.7–16.8 ms. 390 × 844, 3 runs: 9.0 and 9.2 MiB, 60 fps, p95 16.7–16.8 ms. An earlier set of runs on the 640 px version of the demo gave 9.2 / 10.6 MiB (one run at 59.2 fps). Frame times come from the viewer's own `stats()`.
+
+Nothing here is compared with Figma: no matching Figma measurement was taken.
+
+```sh
+cgrun -- python3 bench/motion/measure.py --runs 5 --output /tmp/motion-session.json
+cgrun -- bench/motion/viewer.sh 5 1440x900 1:2/intro
+cgrun -- bench/motion/viewer.sh 3 390x844 1:25/intro
+```
